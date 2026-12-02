@@ -285,7 +285,7 @@ a:hover { color: var(--color-link-hover); }
 #about, html:not(.js) .section { background: var(--color-panel-solo); }
 
 /* White surfaces inside sections switch back to the light (default) scheme. */
-.card, .day, .speaker, .hotel, .callout, .badge {
+.card, .day, .speaker, .hotel, .callout, .badge, .coming-soon {
   --color-text: var(--slr-charcoal);
   --color-heading: var(--slr-teal);
   --color-text-muted: var(--slr-olive);
@@ -516,6 +516,16 @@ html:not(.js) .hero__controls { display: none; }
 .tier li + li { margin-top: var(--space-2xs); }
 .tier .btn { margin-top: auto; }
 .reg-footnote { margin-top: var(--space-lg); font-size: var(--fs-sm); color: var(--color-text-muted); text-align: center; }
+
+/* --- "Coming soon" placeholders -------------------------------------- */
+.coming-soon { text-align: center; padding: var(--space-xl) var(--space-lg); }
+.coming-soon--small { padding: var(--space-lg) var(--space-md); }
+.coming-soon__label {
+  display: inline-block; margin-bottom: var(--space-xs); padding: var(--space-3xs) var(--space-sm);
+  border-radius: var(--radius-pill); background: var(--color-accent-soft); color: var(--color-heading);
+  font-size: var(--fs-xs); font-weight: var(--fw-bold); text-transform: uppercase; letter-spacing: var(--tracking-eyebrow);
+}
+.coming-soon p:last-child { margin-bottom: 0; color: var(--color-text-muted); }
 
 /* --- Lodging & travel ---------------------------------------------------- */
 .travel-grid { display: grid; gap: var(--space-xl); }

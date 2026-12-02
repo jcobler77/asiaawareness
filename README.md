@@ -143,22 +143,21 @@ Everything below needs real content before launch. Search the files for `PLACEHO
 - [ ] **Schedule times:** 5:30 PM, 7:00 PM, 9:00 AM, 12:00 PM, 2:00 PM are draft guesses. The "Draft schedule, subject to change" badge stays until final.
 - [ ] **Session descriptions** in the schedule ("Worship, welcome and vision for Asia", breakouts, commissioning, etc.).
 - [x] **Church address:** 2200 18th Ave. SE, Olympia, WA 98501, linked to Google Maps from the hero location and from Lodging & Travel › Directions & parking.
-- [ ] **Parking details** (lot, overflow, accessible parking).
+- [ ] **Parking details:** the site shows "coming soon".
 - [ ] **Google Maps link:** currently a search query. Swap for the exact place link if you like.
 
 ### Registration
-- [ ] **Full Conference price:** shows `$TBD` (card and FAQ "How much does it cost?").
+- [x] **Full Conference price:** $79 until January 5, 2027, then $89.
 - [x] **Registration link:** both tier buttons go to the Brushfire event page, https://brushfire.com/thefoursquarechurch/conference/645162/details
-- [ ] **Confirm Evening pricing wording:** "$20 with meal, registered in advance · or $5 at the door (session only)". Confirm whether $20 is per evening or covers both evenings, and whether the evening tier includes both Monday and Tuesday nights.
+- [x] **Tuesday Night:** open to everyone, including non-conference registrants. It shows $20 with the Indian dinner, or $5 at the door (carried over from the earlier evening pricing; confirm it). Monday evening is for Full Conference registrants only.
 - [ ] **Full Conference inclusions:** "Conference materials" is assumed; confirm.
 
 ### Speakers & Stories (6 cards)
-- [ ] For each card: photo (square, ~800×800, in `assets/`), name, role/title, nation.
-- [ ] Update each `alt` from "Photo coming soon" to a description, e.g. `alt="Portrait of Jane Doe"`.
+- [ ] **Speakers:** the site shows "Coming soon". A commented template for speaker cards is in `index.html`.
 
 ### Lodging & Travel
-- [ ] **Hotels 1–5:** name, distance from church, group rate (if any), booking URL (`https://HOTEL-n-BOOKING.example`). Remove a row if you only need four.
-- [ ] **Lunch options:** four `[Restaurant n] · [cuisine], [X] min` lines.
+- [ ] **Hotels:** the site shows "Coming soon". A commented template for hotel cards is in `index.html`.
+- [ ] **Lunch options:** the site shows "coming soon".
 
 ### Footer & contact
 - [ ] **Contact email:** `EMAIL@example.org` (appears in footer, registration footnote and FAQ).
