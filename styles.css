@@ -517,6 +517,13 @@ html:not(.js) .hero__controls { display: none; }
 .tier .btn { margin-top: auto; }
 .reg-footnote { margin-top: var(--space-lg); font-size: var(--fs-sm); color: var(--color-text-muted); text-align: center; }
 
+.airport-list { list-style: none; padding: 0; margin: 0 0 var(--space-xs); }
+.airport-list li { padding: var(--space-xs) 0 var(--space-xs) var(--space-sm); border-left: 3px solid var(--color-accent-line); }
+.airport-list li + li { margin-top: var(--space-xs); }
+.airport-list strong { display: block; }
+.airport-list span { color: var(--color-text-muted); font-size: var(--fs-sm); }
+.airport-note { font-size: var(--fs-sm); color: var(--color-text-muted); }
+
 /* --- "Coming soon" placeholders -------------------------------------- */
 .coming-soon { text-align: center; padding: var(--space-xl) var(--space-lg); }
 .coming-soon--small { padding: var(--space-lg) var(--space-md); }
