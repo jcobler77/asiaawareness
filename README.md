@@ -149,7 +149,7 @@ Everything below needs real content before launch. Search the files for `PLACEHO
 ### Registration
 - [x] **Full Conference price:** $79 until January 5, 2027, then $89.
 - [x] **Registration link:** both tier buttons go to the Brushfire event page, https://brushfire.com/thefoursquarechurch/conference/645162/details
-- [x] **Tuesday Night:** open to everyone, including non-conference registrants. It shows $20 with the Indian dinner, or $5 at the door (carried over from the earlier evening pricing; confirm it). Monday evening is for Full Conference registrants only.
+- [ ] **Tuesday Night:** open to everyone, including non-conference registrants; India Night session only, no dinner (both dinners are for Full Conference registrants). Price shown: $5, carried over from the old "session only" door price. Confirm it.
 - [ ] **Full Conference inclusions:** "Conference materials" is assumed; confirm.
 
 ### Speakers & Stories (6 cards)
