@@ -1,8 +1,8 @@
 # Asia Awareness Conference 2027 · Landing Page
 
 A single-page landing site for **See. Love. Reach. ASIA: Asia Awareness Conference 2027**, *Together to the Unreached*, hosted by
-Living Water Foursquare Church (Olympia, WA) with Foursquare Missions International (FMI) Asia,
-April 2027.
+Living Water Foursquare Church (Olympia, WA) and Foursquare Missions International (FMI),
+April 5–7, 2027. Living Water is always named first.
 
 Plain HTML, CSS and vanilla JS. No framework, no build step, no external libraries or web fonts.
 
