@@ -524,6 +524,14 @@ html:not(.js) .hero__controls { display: none; }
 .airport-list span { color: var(--color-text-muted); font-size: var(--fs-sm); }
 .airport-note { font-size: var(--fs-sm); color: var(--color-text-muted); }
 
+.hotel--preferred { border: 2px solid var(--color-accent-line); }
+.hotel__badge {
+  display: inline-block; margin: 0 0 var(--space-2xs) !important; padding: 2px var(--space-xs);
+  border-radius: var(--radius-pill); background: var(--color-accent-soft); color: var(--color-heading) !important;
+  font-size: var(--fs-xs) !important; font-weight: var(--fw-bold); text-transform: uppercase; letter-spacing: 0.08em;
+}
+.hotel-more { margin-top: var(--space-sm); font-size: var(--fs-sm); color: var(--color-text-muted); }
+
 /* --- "Coming soon" placeholders -------------------------------------- */
 .coming-soon { text-align: center; padding: var(--space-xl) var(--space-lg); }
 .coming-soon--small { padding: var(--space-lg) var(--space-md); }

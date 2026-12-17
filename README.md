@@ -156,7 +156,7 @@ Everything below needs real content before launch. Search the files for `PLACEHO
 - [ ] **Speakers:** the site shows "Coming soon". A commented template for speaker cards is in `index.html`.
 
 ### Lodging & Travel
-- [ ] **Hotels:** the site shows "Coming soon". A commented template for hotel cards is in `index.html`.
+- [ ] **Hotels:** preferred hotel added (Hilton Garden Inn Olympia, discounted rate, booking link pre-filled for April 4–8, 2027). Two more options without a discount are still to come.
 - [ ] **Lunch options:** the site shows "coming soon".
 
 ### Footer & contact

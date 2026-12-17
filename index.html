@@ -381,11 +381,18 @@ img,svg{max-width:100%;height:auto;display:block}
       <div class="travel-grid">
         <div>
           <h3>Nearby hotels</h3>
-          <div class="card coming-soon coming-soon--small">
-            <p class="coming-soon__label">Coming soon</p>
-            <p>Recommended hotels and any group rates will be posted here.</p>
-          </div>
-          <!-- When hotels are confirmed, replace the card above with:
+          <ul class="hotel-list">
+            <li class="hotel hotel--preferred">
+              <div>
+                <p class="hotel__badge">Preferred hotel · conference discount</p>
+                <h4>Hilton Garden Inn Olympia</h4>
+                <p>Discounted rate for conference guests · April 4–8, 2027 · <a href="https://maps.app.goo.gl/9LBggjawNMhg9J3R7" rel="noopener">Map<span class="visually-hidden"> of Hilton Garden Inn Olympia (Google Maps)</span></a></p>
+              </div>
+              <a class="btn btn--primary" href="https://www.hilton.com/en/book/reservation/rooms/?ctyhocn=OLMHPGI&amp;arrivalDate=2027-04-04&amp;departureDate=2027-04-08&amp;room1NumAdults=1" rel="noopener">Book<span class="visually-hidden"> Hilton Garden Inn Olympia (Hilton website)</span></a>
+            </li>
+          </ul>
+          <p class="hotel-more">Two more hotel options coming soon.</p>
+          <!-- To add another hotel, copy this card into the list above:
           <ul class="hotel-list">
             <li class="hotel">
               <div><h4>HOTEL NAME</h4><p>X.X miles from the church · group rate</p></div>
@@ -443,7 +450,7 @@ img,svg{max-width:100%;height:auto;display:block}
         </details>
         <details>
           <summary>Where should I stay?</summary>
-          <div class="faq__answer"><p>Recommended hotels are coming soon in <a href="#lodging">Lodging &amp; Travel</a>.</p></div>
+          <div class="faq__answer"><p>Our preferred hotel, Hilton Garden Inn Olympia, has a discounted rate for conference guests. Book it from <a href="#lodging">Lodging &amp; Travel</a>. Two more options are coming soon.</p></div>
         </details>
         <details>
           <summary>What should I bring?</summary>
