@@ -383,15 +383,46 @@ img,svg{max-width:100%;height:auto;display:block}
           <h3>Nearby hotels</h3>
           <ul class="hotel-list">
             <li class="hotel hotel--preferred">
-              <div>
+              <span class="hotel__num" aria-hidden="true">1</span>
+              <div class="hotel__info">
                 <p class="hotel__badge">Preferred hotel · conference discount</p>
                 <h4>Hilton Garden Inn Olympia</h4>
-                <p>Discounted rate for conference guests · April 4–8, 2027</p>
+                <p>About 2 miles from the church · roughly a 7-minute drive</p>
+                <p class="hotel__links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Hilton+Garden+Inn+Olympia%2C+2101+Henderson+Park+Ln+SE%2C+Olympia%2C+WA&amp;destination=Living+Water+Foursquare+Church%2C+2200+18th+Ave+SE%2C+Olympia%2C+WA+98501&amp;travelmode=driving" rel="noopener">Directions to the church<span class="visually-hidden"> from Hilton Garden Inn (Google Maps)</span></a></p>
               </div>
-              <a class="btn btn--primary" href="https://www.hilton.com/en/book/reservation/rooms/?ctyhocn=OLMHPGI&amp;arrivalDate=2027-04-04&amp;departureDate=2027-04-08&amp;room1NumAdults=1" rel="noopener">Book<span class="visually-hidden"> Hilton Garden Inn Olympia (Hilton website)</span></a>
+              <a class="btn btn--primary" href="https://www.hilton.com/en/book/reservation/rooms/?ctyhocn=OLMHPGI&amp;arrivalDate=2027-04-04&amp;departureDate=2027-04-08&amp;room1NumAdults=1" rel="noopener">Book<span class="visually-hidden"> Hilton Garden Inn Olympia at the conference rate (Hilton website)</span></a>
+            </li>
+            <li class="hotel">
+              <span class="hotel__num" aria-hidden="true">2</span>
+              <div class="hotel__info">
+                <h4>Courtyard by Marriott Olympia</h4>
+                <p>About 2 miles from the church · roughly a 7-minute drive</p>
+                <p class="hotel__links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Courtyard+by+Marriott+Olympia%2C+Olympia%2C+WA&amp;destination=Living+Water+Foursquare+Church%2C+2200+18th+Ave+SE%2C+Olympia%2C+WA+98501&amp;travelmode=driving" rel="noopener">Directions to the church<span class="visually-hidden"> from Courtyard by Marriott (Google Maps)</span></a></p>
+              </div>
+              <a class="btn btn--outline" href="https://maps.app.goo.gl/9LBggjawNMhg9J3R7" rel="noopener">View<span class="visually-hidden"> Courtyard by Marriott Olympia on Google Maps</span></a>
+            </li>
+            <li class="hotel">
+              <span class="hotel__num" aria-hidden="true">3</span>
+              <div class="hotel__info">
+                <h4>Holiday Inn Express &amp; Suites Lacey–Olympia</h4>
+                <p>About 3 miles from the church · roughly an 8-minute drive</p>
+                <p class="hotel__links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Holiday+Inn+Express+%26+Suites+Lacey+-+Olympia%2C+Lacey%2C+WA&amp;destination=Living+Water+Foursquare+Church%2C+2200+18th+Ave+SE%2C+Olympia%2C+WA+98501&amp;travelmode=driving" rel="noopener">Directions to the church<span class="visually-hidden"> from Holiday Inn Express (Google Maps)</span></a></p>
+              </div>
+              <a class="btn btn--outline" href="https://maps.app.goo.gl/HgvnXVKdW3iuTLo56" rel="noopener">View<span class="visually-hidden"> Holiday Inn Express &amp; Suites Lacey–Olympia on Google Maps</span></a>
             </li>
           </ul>
-          <p class="hotel-more">Two more hotel options coming soon.</p>
+          <p class="hotel-more">The conference discount is at Hilton Garden Inn only. Drive times are without traffic.</p>
+          <figure class="hotels-map">
+            <a href="assets/photos/hotels-map-2300.jpg">
+              <picture>
+                <source type="image/webp" srcset="assets/photos/hotels-map-1150.webp 1150w, assets/photos/hotels-map-2300.webp 2300w" sizes="(min-width: 960px) 660px, calc(100vw - 2rem)">
+                <img src="assets/photos/hotels-map-1150.jpg" srcset="assets/photos/hotels-map-1150.jpg 1150w, assets/photos/hotels-map-2300.jpg 2300w" sizes="(min-width: 960px) 660px, calc(100vw - 2rem)" width="1150" height="575" loading="lazy" decoding="async"
+                  alt="Map of Olympia and Lacey showing Living Water Foursquare Church, with Hilton Garden Inn (1) and Courtyard by Marriott (2) next to each other about 2 miles west near I-5, and Holiday Inn Express &amp; Suites (3) about 3 miles northeast in Lacey.">
+              </picture>
+              <span class="visually-hidden"> (open the full-size map)</span>
+            </a>
+            <figcaption>Hotels and the church. Tap the map to see it full size. Map data © OpenStreetMap contributors.</figcaption>
+          </figure>
           <!-- To add another hotel, copy this card into the list above:
           <ul class="hotel-list">
             <li class="hotel">
@@ -450,7 +481,7 @@ img,svg{max-width:100%;height:auto;display:block}
         </details>
         <details>
           <summary>Where should I stay?</summary>
-          <div class="faq__answer"><p>Our preferred hotel, Hilton Garden Inn Olympia, has a discounted rate for conference guests. Book it from <a href="#lodging">Lodging &amp; Travel</a>. Two more options are coming soon.</p></div>
+          <div class="faq__answer"><p>Our preferred hotel, Hilton Garden Inn Olympia, has a discounted rate for conference guests. Courtyard by Marriott (next door) and Holiday Inn Express &amp; Suites in Lacey are nearby options without a discount. See them on the map in <a href="#lodging">Lodging &amp; Travel</a>.</p></div>
         </details>
         <details>
           <summary>What should I bring?</summary>

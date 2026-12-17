@@ -156,7 +156,12 @@ Everything below needs real content before launch. Search the files for `PLACEHO
 - [ ] **Speakers:** the site shows "Coming soon". A commented template for speaker cards is in `index.html`.
 
 ### Lodging & Travel
-- [ ] **Hotels:** preferred hotel added (Hilton Garden Inn Olympia, discounted rate, booking link pre-filled for April 4–8, 2027). Two more options without a discount are still to come.
+- [x] **Hotels:** three hotels, numbered to match the map in Lodging & Travel.
+  1. Hilton Garden Inn Olympia: preferred, with the conference discount. Its booking link is pre-filled for April 4–8, 2027.
+  2. Courtyard by Marriott Olympia.
+  3. Holiday Inn Express & Suites Lacey–Olympia.
+
+  Each card has driving directions to the church. The map (`assets/photos/hotels-map-*`) is a static image built from OpenStreetMap data; rebuild it if a hotel changes. Drive distances are from OSRM and don't include traffic.
 - [ ] **Lunch options:** the site shows "coming soon".
 
 ### Footer & contact

@@ -525,6 +525,25 @@ html:not(.js) .hero__controls { display: none; }
 .airport-note { font-size: var(--fs-sm); color: var(--color-text-muted); }
 
 .hotel--preferred { border: 2px solid var(--color-accent-line); }
+.hotel { flex-wrap: nowrap; align-items: flex-start; }
+.hotel__info { flex: 1 1 auto; min-width: 0; }
+.hotel__num {
+  flex: none; display: grid; place-items: center; width: 32px; height: 32px; margin-top: 2px;
+  border-radius: 50%; background: var(--slr-copper-light); color: var(--slr-charcoal); /* 7.4:1 */
+  font-weight: var(--fw-bold); font-size: var(--fs-sm);
+}
+.hotel .btn { flex: none; align-self: center; }
+@media (max-width: 29.99em) {
+  .hotel-list .hotel { display: grid; grid-template-columns: 32px 1fr; column-gap: 12px; row-gap: var(--space-xs); }
+  .hotel-list .hotel .btn { grid-column: 2; justify-self: start; }
+}
+.hotel__links { margin-top: var(--space-3xs) !important; }
+.hotel__links a { color: var(--color-link); font-weight: var(--fw-semibold); }
+.hotels-map { margin: var(--space-md) 0 0; }
+.hotels-map a { display: block; border-radius: var(--radius-md); overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,.3); }
+.hotels-map img { width: 100%; height: auto; }
+.hotels-map a:focus-visible { outline-offset: 3px; }
+.hotels-map figcaption { margin-top: var(--space-xs); font-size: var(--fs-sm); color: var(--color-text-muted); }
 .hotel__badge {
   display: inline-block; margin: 0 0 var(--space-2xs) !important; padding: 2px var(--space-xs);
   border-radius: var(--radius-pill); background: var(--color-accent-soft); color: var(--color-heading) !important;
